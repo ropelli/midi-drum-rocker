@@ -167,6 +167,21 @@ func TestReplayWithHihatAndRideCombo(t *testing.T) {
 	filePath := "test_data/hihat-ride.txt"
 	replay(settings, filePath, true, np)
 	np.assertSequence(t, []MidiNote{SETUP, NOTE_HIHAT, NOTE_RIDE})
+	filePath = "test_data/with-axis/10-hihat-ride.txt"
+	np.clear()
+	replay(settings, filePath, true, np)
+	np.assertSequence(t, []MidiNote{SETUP,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+		NOTE_HIHAT, NOTE_RIDE,
+	})
 }
 
 func TestReplayWithCombos(t *testing.T) {
