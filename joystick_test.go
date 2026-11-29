@@ -216,6 +216,7 @@ func TestReplayWithSmallCombos(t *testing.T) {
 	assert_small_combo(t, "green-hihat.txt", NOTE_TOM3, NOTE_HIHAT)
 	assert_small_combo(t, "green-ride.txt", NOTE_TOM3, NOTE_RIDE)
 	assert_small_combo(t, "green-crash.txt", NOTE_TOM3, NOTE_CRASH)
+	assert_small_combo(t, "crash-ride.txt", NOTE_RIDE, NOTE_CRASH)
 }
 
 func assert_small_combo(t *testing.T, path string, sequence ...MidiNote) {
